@@ -1,0 +1,2 @@
+# wisatalokal-bojonegoro
+web
